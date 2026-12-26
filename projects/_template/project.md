@@ -37,4 +37,4 @@ draft: true                   # set to false to publish
 ---
 
 Write a longer project description here (optional). Explain the brief, the challenges
-and what Axisys delivered.
+and what I delivered.

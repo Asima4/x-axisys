@@ -124,4 +124,4 @@ order: 5
 draft: false
 ---
 
-A two-storey residence with full-height glazing and a continuous balcony. Axisys produced the architectural drawing set and a coordinated structural package covering foundations, floor and roof framing, and connection details.
+A two-storey residence with full-height glazing and a continuous balcony. I produced the architectural drawing set and a coordinated structural package covering foundations, floor and roof framing, and connection details.

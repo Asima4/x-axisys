@@ -76,4 +76,4 @@ order: 9
 draft: false
 ---
 
-An elevated wraparound deck connecting an existing deck to an above-ground pool. Axisys delivered the structural design and permit drawings, including foundations, framing, guardrails and typical details.
+An elevated wraparound deck connecting an existing deck to an above-ground pool. I delivered the structural design and permit drawings, including foundations, framing, guardrails and typical details.

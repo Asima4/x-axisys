@@ -133,4 +133,4 @@ order: 1
 draft: false
 ---
 
-A large contemporary residence on a sloping mountain lot, combining a main house with a separate guest house. Axisys delivered a coordinated package — from 3D concept views and floor plans to structural framing and electrical layouts — ready for building permit application.
+A large contemporary residence on a sloping mountain lot, combining a main house with a separate guest house. I delivered a coordinated package — from 3D concept views and floor plans to structural framing and electrical layouts — ready for building permit application.

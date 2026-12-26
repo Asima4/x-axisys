@@ -104,4 +104,4 @@ order: 6
 draft: false
 ---
 
-A multi-storey apartment building analysed as a complete 3D model. Axisys prepared the structural calculation report, covering model properties, seismic and wind analysis, loads, member design, wall panels, deflection and story drift.
+A multi-storey apartment building analysed as a complete 3D model. I prepared the structural calculation report, covering model properties, seismic and wind analysis, loads, member design, wall panels, deflection and story drift.

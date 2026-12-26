@@ -98,4 +98,4 @@ order: 7
 draft: false
 ---
 
-A public park pavilion with curved steel roof beams on HSS columns. Axisys carried out the full structural analysis and design — loads, member and connection checks, the adjoining utility room and foundations — documented in a detailed calculation report.
+A public park pavilion with curved steel roof beams on HSS columns. I carried out the full structural analysis and design — loads, member and connection checks, the adjoining utility room and foundations — documented in a detailed calculation report.

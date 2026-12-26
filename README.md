@@ -1,6 +1,6 @@
-# Axisys Global Engineering — Website
+# Aasim — Portfolio website
 
-Official website for **Axisys Global Engineering** — *Beyond Boundaries, Beyond Blueprints*.
+Personal portfolio of freelance structural, architectural, MEP and BIM projects.
 
 Built with [Astro](https://astro.build) as a fast static site, hosted on Netlify.
 
@@ -9,18 +9,17 @@ Built with [Astro](https://astro.build) as a fast static site, hosted on Netlify
 | URL | Page |
 | --- | --- |
 | `/` | Home |
-| `/services/` | The XI — 11 engineering services |
+| `/services/` | What I do — five disciplines, each linked to project work |
 | `/projects/` | Project portfolio (sample project + your real projects) |
 | `/projects/sample-residence/` | Sample project: interactive 3D model, renders and 9 drawing sheets |
-| `/ai-innovation/` | AI & Innovation, StruxNova |
 | `/about/` | About |
-| `/careers/` | Careers + job application form (CV upload) |
-| `/contact/` | Contact + quote request form |
+| `/contact/` | Contact form |
+| `/estimate/` | Project scope builder |
 | `/privacy-policy/`, `/terms/` | Legal |
 
 ## Editing content
 
-Most text lives in **`src/data/site.ts`** (services, process steps, sectors, navigation).
+Most text lives in **`src/data/site.ts`** (name, services, process steps, navigation).
 Page-specific text is in `src/pages/*.astro`.
 
 ## 3D model & drawing set (sample project)
@@ -60,11 +59,10 @@ npm run build    # outputs the site to dist/
 
 The site is hosted free on **Netlify**, connected to this GitHub repo. Every `git push` to `main` rebuilds and publishes the site automatically (settings in `netlify.toml`).
 
-- Domain: `axisysglobal.com` is registered at Hostinger. DNS there points the site to Netlify (A record `@` and CNAME `www`); the MX/TXT records for Hostinger email stay unchanged.
+- Domain: the site address is not hard-coded for production. Netlify's `URL` variable (the primary domain) feeds canonical links, the sitemap and robots.txt, so changing the primary domain in Netlify and redeploying updates them all.
 - HTTPS certificate: issued automatically by Netlify.
 
 ### Forms
 
-The quote form (`/contact/`) and job application form (`/careers/`, with CV upload) use **Netlify Forms**.
-Submissions appear in Netlify → Site → Forms, and email notifications go to `aasim@axisysglobal.com` (set under Forms → Submission notifications).
+The contact form (`quote`) and scope builder (`scope`) use **Netlify Forms**. Submissions appear in Netlify → Site → Forms; email notifications are set under Forms → Submission notifications.
 Spam protection: hidden honeypot field plus Netlify's built-in spam filter.

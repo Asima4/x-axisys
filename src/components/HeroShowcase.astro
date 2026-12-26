@@ -4,7 +4,7 @@ import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
 import type { ImageMetadata } from 'astro';
 import Icon from './Icon.astro';
-import { site } from '../data/site';
+import { allServices, site } from '../data/site';
 
 // Pick the strongest photoreal render from each project (by file name inside the project folder).
 const picks: { id: string; file: RegExp; position?: string }[] = [
@@ -27,7 +27,7 @@ const slides = picks
   })
   .filter((s): s is NonNullable<typeof s> => s !== null);
 
-const withCoords = projects.filter((p) => p.data.location);
+const withCoords = projects.filter((p) => p.data.location?.endsWith('USA'));
 const states = new Set(withCoords.map((p) => p.data.location!.split(',').map((s) => s.trim()).filter((s) => s !== 'USA').pop()));
 ---
 
@@ -53,20 +53,20 @@ const states = new Set(withCoords.map((p) => p.data.location!.split(',').map((s)
 
   <div class="container hero__inner">
     <div class="hero__copy">
-      <p class="eyebrow">{site.name}</p>
-      <h1>Beyond boundaries. Beyond blueprints.</h1>
+      <p class="eyebrow">Freelance portfolio</p>
+      <h1>I’m {site.name}. This is my work.</h1>
       <p class="lead">
-        Architecture, structural, MEP and BIM engineering — delivered as one coordinated package, from first concept to permit
-        and construction.
+        Structural design, architectural drawings, MEP and BIM models — projects I’ve worked on as a freelancer, with the drawings, models and
+        calculations behind each one.
       </p>
       <div class="btn-row">
-        <a class="btn" href="/projects/">View our projects <Icon name="ArrowRight" /></a>
-        <a class="btn btn--outline" href="/contact/">Request a quote</a>
+        <a class="btn" href="/projects/">View my projects <Icon name="ArrowRight" /></a>
+        <a class="btn btn--outline" href="/contact/">Contact me</a>
       </div>
       <dl class="hero__specs">
         <div><dt>{projects.length}</dt><dd>Projects</dd></div>
         <div><dt>{states.size}</dt><dd>US states</dd></div>
-        <div><dt>XI</dt><dd>Integrated disciplines</dd></div>
+        <div><dt>{allServices.length}</dt><dd>Disciplines</dd></div>
       </dl>
     </div>
 

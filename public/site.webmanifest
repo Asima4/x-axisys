@@ -1,6 +1,6 @@
 {
-  "name": "Axisys Global Engineering",
-  "short_name": "Axisys",
+  "name": "Aasim — Portfolio",
+  "short_name": "Aasim",
   "icons": [
     { "src": "/web-app-manifest-192x192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
     { "src": "/web-app-manifest-512x512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }

@@ -15,13 +15,12 @@ const fullTitle = title ? `${title} | ${site.name}` : `${site.name} — ${site.t
 const canonical = new URL(Astro.url.pathname, site.url).href;
 const ogImage = new URL('/og-image.png', site.url).href;
 
-const orgSchema = {
+const personSchema = {
   '@context': 'https://schema.org',
-  '@type': 'Organization',
+  '@type': 'Person',
   name: site.name,
   url: site.url,
-  logo: new URL('/web-app-manifest-512x512.png', site.url).href,
-  slogan: site.tagline,
+  description: site.tagline,
 };
 ---
 
@@ -44,7 +43,8 @@ const orgSchema = {
     <link rel="sitemap" href="/sitemap-index.xml" />
 
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content={site.name} />
+    <meta property="og:site_name" content={`${site.name} — Portfolio`} />
+    <meta name="author" content={site.name} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
@@ -54,7 +54,7 @@ const orgSchema = {
     <script is:inline>
       document.documentElement.classList.remove('no-js');
     </script>
-    <script type="application/ld+json" set:html={JSON.stringify(orgSchema)} />
+    <script type="application/ld+json" set:html={JSON.stringify(personSchema)} />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>

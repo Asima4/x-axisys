@@ -16,7 +16,7 @@ import { getSheets } from '../lib/sheets';
 import { getCollection } from 'astro:content';
 import ProjectCard from '../components/ProjectCard.astro';
 import Icon from '../components/Icon.astro';
-import { processSteps, sectors, serviceGroups, site } from '../data/site';
+import { processSteps, serviceGroups } from '../data/site';
 
 const featured = (await getCollection('projects', ({ data }) => !data.draft && data.featured)).sort((a, b) => a.data.order - b.data.order).slice(0, 4);
 const projectCount = (await getCollection('projects', ({ data }) => !data.draft)).length;
@@ -27,18 +27,18 @@ const ellijay = ellijayEntry?.data.compare[0];
 const pillars = [
   {
     icon: 'Network',
-    title: 'Integrated by design',
-    text: 'Structure, architecture and MEP are developed together in one coordinated model — so clashes are solved on screen, not on site.',
+    title: 'Coordinated',
+    text: 'Structure, architecture and MEP are checked against each other, so clashes are solved on screen and not on site.',
   },
   {
-    icon: 'Cpu',
-    title: 'Digital-first delivery',
-    text: 'BIM, automation and AI-assisted checks speed up iterations and give you accurate quantities and documentation.',
+    icon: 'Ruler',
+    title: 'Backed by calculations',
+    text: 'Structural drawings come with the loads, codes and member checks they are based on.',
   },
   {
-    icon: 'Leaf',
-    title: 'Sustainable outcomes',
-    text: 'Energy, daylight and carbon are considered from concept, helping you meet targets without late redesign.',
+    icon: 'Boxes',
+    title: 'Shown in 3D',
+    text: 'Models and renderings make a design easy to review before anything is built.',
   },
 ];
 ---
@@ -55,7 +55,7 @@ const pillars = [
           <div class="section-head section-head--split reveal">
             <div>
               <p class="eyebrow">Selected work</p>
-              <h2>Projects we’ve engineered.</h2>
+              <h2>Projects I’ve worked on.</h2>
             </div>
             <div class="services-head__aside">
               <p class="lead">From mountain homes and tiny home villages to food courts, steel pavilions and multi-family buildings — see the drawings and models behind each one.</p>
@@ -95,7 +95,7 @@ const pillars = [
           <p class="eyebrow">Drawing ↔ Render</p>
           <h2>Drag to see the drawing become the building.</h2>
         </div>
-        <p class="lead">Our drawings and models come from the same source, so every line matches. Drag the handle on each image.</p>
+        <p class="lead">My drawings and models come from the same source, so every line matches. Drag the handle on each image.</p>
       </div>
       <div class="compare-grid">
         {
@@ -132,12 +132,12 @@ const pillars = [
     <div class="container">
       <div class="section-head section-head--split reveal">
         <div>
-          <p class="eyebrow">Our approach</p>
-          <h2>Engineering that connects every axis of your project.</h2>
+          <p class="eyebrow">My approach</p>
+          <h2>Drawings, calculations and models that agree.</h2>
         </div>
         <p class="lead">
-          Most delays and cost overruns happen where disciplines meet. Axisys brings them under one roof, working in a shared
-          model with one point of contact — so decisions are faster and drawings agree with each other.
+          A lot of site problems start where one drawing contradicts another. I work from one coordinated set, and you deal
+          directly with the person doing the work.
         </p>
       </div>
 
@@ -160,12 +160,12 @@ const pillars = [
     <div class="container">
       <div class="section-head section-head--split reveal">
         <div>
-          <p class="eyebrow">The XI</p>
-          <h2>Eleven disciplines. One accountable team.</h2>
+          <p class="eyebrow">What I do</p>
+          <h2>The work I take on.</h2>
         </div>
         <div class="services-head__aside">
-          <p class="lead">Engage us for a single discipline, or for complete multidisciplinary delivery.</p>
-          <a class="text-link" href="/services/">See all services in detail <Icon name="ArrowRight" /></a>
+          <p class="lead">Take one piece on its own, or combine them into a full package.</p>
+          <a class="text-link" href="/services/">See each one in detail <Icon name="ArrowRight" /></a>
         </div>
       </div>
 
@@ -216,7 +216,7 @@ const pillars = [
   <section class="section section--tint">
     <div class="container">
       <div class="section-head reveal">
-        <p class="eyebrow">How we work</p>
+        <p class="eyebrow">How I work</p>
         <h2>A clear process from brief to build.</h2>
       </div>
       <ol class="process">
@@ -232,58 +232,6 @@ const pillars = [
       </ol>
     </div>
   </section>
-
-  <!-- AI & Innovation -->
-  <section class="section dark innovation">
-    <div class="container innovation__inner">
-      <div class="innovation__copy reveal">
-        <p class="eyebrow">AI &amp; Innovation</p>
-        <h2>Introducing StruxNova.</h2>
-        <p class="lead">
-          Our AI engineering platform in development — bringing design automation, model checking and real-time collaboration into
-          one workspace for every discipline.
-        </p>
-        <a class="text-link" href="/ai-innovation/">Explore AI &amp; Innovation <Icon name="ArrowRight" /></a>
-      </div>
-      <div class="innovation__panel reveal">
-        <div class="innovation__panel-head">
-          <span class="mono">STRUXNOVA</span>
-          <span class="badge mono">In development</span>
-        </div>
-        <ul class="check-list">
-          {
-            ['Unified AI interface', 'Real-time collaboration', 'Cloud-based processing', 'Automated model checking', 'Advanced analytics', 'Cross-platform integration'].map((f) => (
-              <li>
-                <Icon name="Check" />
-                <span>{f}</span>
-              </li>
-            ))
-          }
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- Sectors -->
-  <section class="section">
-    <div class="container">
-      <div class="section-head reveal">
-        <p class="eyebrow">Sectors</p>
-        <h2>Built for the buildings that shape how we live and work.</h2>
-      </div>
-      <ul class="sectors">
-        {
-          sectors.map((s, i) => (
-            <li class="reveal" style={`transition-delay:${i * 50}ms`}>
-              <Icon name={s.icon} size={28} />
-              <span>{s.name}</span>
-            </li>
-          ))
-        }
-      </ul>
-    </div>
-  </section>
-
 
   <CtaBand />
 </Base>
@@ -366,7 +314,7 @@ const pillars = [
 
   @media (min-width: 1000px) {
     .service-index {
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       gap: 40px;
     }
   }
@@ -478,81 +426,4 @@ const pillars = [
     color: var(--muted);
   }
 
-  /* Innovation */
-  .innovation__inner {
-    display: grid;
-    gap: 48px;
-    align-items: center;
-  }
-
-  @media (min-width: 960px) {
-    .innovation__inner {
-      grid-template-columns: 1.1fr 1fr;
-      gap: 80px;
-    }
-  }
-
-  .innovation__copy {
-    display: grid;
-    gap: 22px;
-    justify-items: start;
-  }
-
-  .innovation__panel {
-    padding: clamp(28px, 3.5vw, 40px);
-    border: 1px solid var(--line-dark);
-    background:
-      linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px) 0 0 / 32px 32px,
-      linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px) 0 0 / 32px 32px,
-      var(--steel-2);
-    color: var(--on-dark);
-  }
-
-  .innovation__panel-head {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 12px;
-    padding-bottom: 20px;
-    margin-bottom: 24px;
-    border-bottom: 1px solid var(--line-dark);
-    font-size: 0.85rem;
-    letter-spacing: 0.14em;
-  }
-
-  .badge {
-    padding: 4px 10px;
-    border: 1px solid var(--red);
-    color: #ff8a8b;
-    font-size: 0.7rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-  }
-
-  /* Sectors */
-  .sectors {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
-    gap: 12px;
-  }
-
-  .sectors li {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    padding: 22px 24px;
-    background: var(--white);
-    border: 1px solid var(--line);
-    color: var(--ink);
-    font-weight: 600;
-    font-size: 1.05rem;
-  }
-
-  .sectors li :global(svg) {
-    flex: none;
-    color: var(--blue);
-  }
 </style>

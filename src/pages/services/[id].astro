@@ -61,11 +61,11 @@ const videoProject = rule?.video ? projects.find((p) => p.data.video) : undefine
 const siblings = group.services.filter((s) => s.id !== service.id);
 ---
 
-<Base title={service.name} description={`${service.summary} Axisys Global Engineering — ${group.title}.`}>
+<Base title={service.name} description={`${service.summary} Freelance work by Aasim.`}>
   <PageHero eyebrow={`${service.code} · ${group.title}`} title={service.name} lead={service.summary}>
     <div class="btn-row">
-      <a class="btn" href="/contact/">Request a quote <Icon name="ArrowRight" /></a>
-      <a class="btn btn--outline" href="/services/">All services</a>
+      <a class="btn" href="/contact/">Contact me <Icon name="ArrowRight" /></a>
+      <a class="btn btn--outline" href="/services/">Everything I do</a>
     </div>
     {
       gallery[0] && (
@@ -97,7 +97,7 @@ const siblings = group.services.filter((s) => s.id !== service.id);
         </div>
       </div>
       <aside class="detail__aside reveal">
-        <h3 class="detail__label mono">How we deliver</h3>
+        <h3 class="detail__label mono">How I work</h3>
         <ol class="steps">
           {
             processSteps.map((s, i) => (
@@ -121,10 +121,10 @@ const siblings = group.services.filter((s) => s.id !== service.id);
         <div class="container">
           <div class="section-head section-head--split reveal">
             <div>
-              <p class="eyebrow">From our projects</p>
+              <p class="eyebrow">From my projects</p>
               <h2>{rule!.label}</h2>
             </div>
-            <p class="lead">Real {service.name.toLowerCase()} work from Axisys projects. Click any sheet to zoom in.</p>
+            <p class="lead">Real {service.name.toLowerCase()} work from my projects. Click any sheet to zoom in.</p>
           </div>
           <div class="work">
             {gallery.map((w, i) => (

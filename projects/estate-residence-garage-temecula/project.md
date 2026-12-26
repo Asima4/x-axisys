@@ -119,4 +119,4 @@ order: 3
 draft: false
 ---
 
-An estate property in Temecula with a main house and ADU, and a separate two-level garage for six cars. The garage's wide door openings leave little solid wall, so its lateral system combines steel moment frames, analysed in RISA-3D, with Simpson Strong-Wall panels and wood shear walls. In the main house, steel W-shape beams and columns work alongside LVL and glulam framing. Axisys designed the structure of both buildings, including the steel connections, hold-downs and foundations, and issued permit drawing sets with full calculation packages.
+An estate property in Temecula with a main house and ADU, and a separate two-level garage for six cars. The garage's wide door openings leave little solid wall, so its lateral system combines steel moment frames, analysed in RISA-3D, with Simpson Strong-Wall panels and wood shear walls. In the main house, steel W-shape beams and columns work alongside LVL and glulam framing. I designed the structure of both buildings, including the steel connections, hold-downs and foundations, and issued permit drawing sets with full calculation packages.

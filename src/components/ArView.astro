@@ -13,7 +13,7 @@ interface Props {
 }
 
 const { id, src, title, scale, variant = 'outline' } = Astro.props;
-const pageUrl = new URL(`${Astro.url.pathname}#ar-${id}`, Astro.site ?? 'https://axisysglobal.com').toString();
+const pageUrl = new URL(`${Astro.url.pathname}#ar-${id}`, Astro.site).toString();
 const qr = await QRCode.toString(pageUrl, { type: 'svg', margin: 1, color: { dark: '#14161a', light: '#ffffff' } });
 ---
 

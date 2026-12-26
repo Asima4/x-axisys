@@ -3,7 +3,7 @@ dist/
 .astro/
 .env
 .DS_Store
-axisys-website-upload.zip
+website-upload.zip
 
 # Client source files — never publish original drawing sets
 projects/**/*.pdf

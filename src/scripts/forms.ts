@@ -39,12 +39,6 @@ function validate(form: HTMLFormElement) {
     else if (v.tooShort) message = `Please add a little more detail (at least ${(el as HTMLTextAreaElement).minLength} characters).`;
     else if (!v.valid) message = `Check ${fieldLabel(el).toLowerCase()}.`;
 
-    if (!message && el instanceof HTMLInputElement && el.type === 'file' && el.files?.[0]) {
-      const maxMb = Number(el.dataset.maxMb || 5);
-      const file = el.files[0];
-      if (file.size > maxMb * 1024 * 1024) message = `File is too large — maximum ${maxMb} MB.`;
-      else if (!/\.(pdf|docx?)$/i.test(file.name)) message = 'Upload a PDF or Word document.';
-    }
 
     if (message) {
       showError(el, message);
@@ -74,11 +68,10 @@ document.querySelectorAll<HTMLFormElement>('form[data-ajax-form]').forEach((form
     label.textContent = 'Sending…';
 
     try {
-      // Netlify Forms accepts the submission at the site root; multipart keeps CV uploads intact.
+      // Netlify Forms accepts the submission at the site root; it is sent as multipart form data.
       const res = await fetch('/', { method: 'POST', body: new FormData(form) });
       if (!res.ok) throw new Error('send-failed');
 
-      const isApplication = form.querySelector<HTMLInputElement>('[name="form_type"]')?.value === 'application';
       const wrap = document.createElement('div');
       wrap.className = 'form-success';
       wrap.setAttribute('tabindex', '-1');
@@ -86,10 +79,8 @@ document.querySelectorAll<HTMLFormElement>('form[data-ajax-form]').forEach((form
         <div class="form-success__icon">${successIcon}</div>
         <h3></h3>
         <p></p>`;
-      wrap.querySelector('h3')!.textContent = isApplication ? 'Application received' : 'Thank you — your enquiry is in';
-      wrap.querySelector('p')!.textContent = isApplication
-        ? 'Thanks for your interest in Axisys. Our team reviews every application and will contact you if your profile matches a current need.'
-        : 'Our engineering team will review your project and get back to you within one to two business days.';
+      wrap.querySelector('h3')!.textContent = 'Thank you — your enquiry is in';
+      wrap.querySelector('p')!.textContent = 'I’ll review your project and get back to you within one to two business days.';
       form.replaceWith(wrap);
       wrap.focus();
     } catch {

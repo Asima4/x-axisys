@@ -89,4 +89,4 @@ order: 2
 draft: false
 ---
 
-A two-level family home on a sloping site in Temecula. The lower level is a concrete basement whose retaining walls hold back the hillside and support the light-frame wood house above. Axisys carried out the seismic analysis, shear wall and hold-down design, floor and roof framing, and the concrete retaining walls, columns and footings, issued as a structural permit set with a full calculation package.
+A two-level family home on a sloping site in Temecula. The lower level is a concrete basement whose retaining walls hold back the hillside and support the light-frame wood house above. I carried out the seismic analysis, shear wall and hold-down design, floor and roof framing, and the concrete retaining walls, columns and footings, issued as a structural permit set with a full calculation package.

@@ -105,4 +105,4 @@ order: 8
 draft: false
 ---
 
-A single-storey hip-roof home with open-plan living, covered lanai and two-car garage. Axisys prepared presentation-quality plans alongside the construction drawing set.
+A single-storey hip-roof home with open-plan living, covered lanai and two-car garage. I prepared presentation-quality plans alongside the construction drawing set.

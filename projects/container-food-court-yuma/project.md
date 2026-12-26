@@ -123,4 +123,4 @@ order: 3
 draft: false
 ---
 
-A destination food court arranged around a shaded central patio, with container kitchens, signage towers and elevated bridges. Axisys produced the architectural layouts and the structural design of the steel canopy, container towers, stairs and truss bridges.
+A destination food court arranged around a shaded central patio, with container kitchens, signage towers and elevated bridges. I produced the architectural layouts and the structural design of the steel canopy, container towers, stairs and truss bridges.

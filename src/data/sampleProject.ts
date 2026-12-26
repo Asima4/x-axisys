@@ -7,7 +7,7 @@ export const sampleProject = {
   title: 'Two-Storey Residence',
   sector: 'Residential',
   summary:
-    'A sample project showing how Axisys delivers architecture, structure and MEP from one coordinated model — complete with an interactive 3D model and a full drawing set.',
+    'A sample project showing architecture, structure and MEP drawn from one coordinated model — complete with an interactive 3D model and a full drawing set.',
   disciplines: ['arch', 'str', 'mep'] as const,
   facts: [
     { label: 'Type', value: 'Detached residence' },

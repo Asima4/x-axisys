@@ -1,5 +1,6 @@
 ---
 // US project map, rendered to SVG at build time (no map library shipped to the browser).
+import { allServices } from '../data/site';
 import { getCollection } from 'astro:content';
 import { geoAlbersUsa, geoPath } from 'd3-geo';
 import { feature, mesh } from 'topojson-client';
@@ -48,7 +49,7 @@ const pins = all
 
 const activeStates = new Set(pins.map((p) => p.state));
 const stateCount = activeStates.size;
-const disciplineCount = new Set(all.flatMap((p) => p.data.disciplines.filter((d) => d !== 'render'))).size;
+const disciplineCount = allServices.length;
 ---
 
 <section class="section dark map-section" id="map">
@@ -57,7 +58,7 @@ const disciplineCount = new Set(all.flatMap((p) => p.data.disciplines.filter((d)
       heading && (
         <div class="section-head section-head--split reveal">
           <div>
-            <p class="eyebrow">Where we’ve worked</p>
+            <p class="eyebrow">Where my projects are</p>
             <h2>Projects across {stateCount} US states.</h2>
           </div>
           <dl class="map-stats">
@@ -80,7 +81,7 @@ const disciplineCount = new Set(all.flatMap((p) => p.data.disciplines.filter((d)
 
     <div class="map" data-map>
       <div class="map__canvas reveal">
-        <svg viewBox={`0 0 ${W} ${H}`} class="map__svg" role="img" aria-label={`Map of the United States showing ${pins.length} Axisys project locations`}>
+        <svg viewBox={`0 0 ${W} ${H}`} class="map__svg" role="img" aria-label={`Map of the United States showing ${pins.length} project locations`}>
           <defs>
             <pattern id="map-grid" width="24" height="24" patternUnits="userSpaceOnUse">
               <path d="M24 0H0V24" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1"></path>

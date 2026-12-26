@@ -1,5 +1,5 @@
 ---
-// How Axisys delivers MEP / BIM: LOD progression (illustrated on one duct run), coordination workflow and deliverables.
+// MEP / BIM process: LOD progression (illustrated on one duct run), coordination workflow and deliverables.
 import Icon from './Icon.astro';
 
 const lods = [
@@ -27,14 +27,14 @@ const deliverables = [
   'Hanger, sleeve and penetration layouts',
   'IFC / NWD / RVT model exports',
 ];
-const software = ['Revit MEP', 'Navisworks', 'AutoCAD MEP', 'Dynamo', 'ACC / BIM 360', 'HAP', 'DIALux'];
+const software = ['Revit', 'AutoCAD', 'DIALux'];
 ---
 
 <section class="section section--white rule-top bim" id="bim-process">
   <div class="container">
     <div class="section-head section-head--split reveal">
       <div>
-        <p class="eyebrow">How we deliver BIM</p>
+        <p class="eyebrow">How I work in BIM</p>
         <h2>From reserved space to as-built model.</h2>
       </div>
       <p class="lead">Level of Development (LOD) defines how complete and reliable each model element is at each stage. Here is the same supply duct and VAV box as it develops through a project.</p>
@@ -42,7 +42,7 @@ const software = ['Revit MEP', 'Navisworks', 'AutoCAD MEP', 'Dynamo', 'ACC / BIM
 
     <a class="bim__live reveal" href="/projects/hvac-central-plant-room/#bim-model">
       <span class="bim__live-icon"><Icon name="Box" size={22} /></span>
-      <span><strong>See a real project model live</strong> — our construction-issue Revit model of an HVAC central plant room: nearly 3,000 elements, 57 systems, schedules straight from the model.</span>
+      <span><strong>See a real project model live</strong> — my construction-issue Revit model of an HVAC central plant room: nearly 3,000 elements, 57 systems, schedules straight from the model.</span>
       <Icon name="ArrowRight" />
     </a>
 
@@ -134,7 +134,7 @@ const software = ['Revit MEP', 'Navisworks', 'AutoCAD MEP', 'Dynamo', 'ACC / BIM
       <div class="bim__card reveal">
         <h3 class="mono">Software</h3>
         <ul class="bim__chips">{software.map((s) => <li>{s}</li>)}</ul>
-        <h3 class="mono">Standards we model to</h3>
+        <h3 class="mono">Standards I model to</h3>
         <ul class="bim__chips">
           <li>ASHRAE 62.1 / 90.1</li>
           <li>SMACNA</li>

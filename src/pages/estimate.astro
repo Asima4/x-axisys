@@ -36,13 +36,13 @@ const timelines = ['As soon as possible', 'Within 1–3 months', 'Within 3–6 m
 const steps = ['Building', 'Services', 'Size & structure', 'Site & timing', 'Your details'];
 ---
 
-<Base title="Project Scope Builder" description="Answer five quick questions and see the drawing set, deliverables and inputs a project like yours typically needs — then send the brief to Axisys for a quote.">
+<Base title="Project Scope Builder" description="Answer five quick questions and see the drawing set, deliverables and inputs a project like yours typically needs — then send me the brief for a quote.">
   <section class="est dark">
     <div class="container">
       <div class="est__head">
         <p class="eyebrow">Instant scope</p>
         <h1>Build your project scope in two minutes.</h1>
-        <p class="lead">Answer five quick questions. You'll see the drawing set and deliverables a project like yours typically needs — and our team receives a complete brief to quote from.</p>
+        <p class="lead">Answer five quick questions. You'll see the drawing set and deliverables a project like yours typically needs — and I receive a complete brief to quote from.</p>
       </div>
 
       <div class="est__grid">
@@ -160,7 +160,7 @@ const steps = ['Building', 'Services', 'Size & structure', 'Site & timing', 'You
           </fieldset>
 
           <fieldset class="est__step" data-step="4" hidden>
-            <legend>Where should we send your quote?</legend>
+            <legend>Where should I send your quote?</legend>
             <div class="form__grid">
               <div class="field">
                 <label for="s-name">Full name <span aria-hidden="true">*</span></label>
@@ -179,7 +179,7 @@ const steps = ['Building', 'Services', 'Size & structure', 'Site & timing', 'You
                 <input id="s-company" name="company" type="text" autocomplete="organization" maxlength="160" />
               </div>
               <div class="field field--full">
-                <label for="s-notes">Anything else we should know?</label>
+                <label for="s-notes">Anything else I should know?</label>
                 <textarea id="s-notes" name="notes" rows="4" maxlength="3000" placeholder="Existing drawings, special requirements, deadlines…"></textarea>
               </div>
             </div>
@@ -209,7 +209,7 @@ const steps = ['Building', 'Services', 'Size & structure', 'Site & timing', 'You
             <ul class="est__sheets" data-sheets><li class="est__empty">Select services to see the sheets.</li></ul>
             <h3 class="mono">Helpful to have ready</h3>
             <ul class="est__needs" data-needs></ul>
-            <p class="est__fine">A typical scope for this kind of project — your actual scope is confirmed in our proposal.</p>
+            <p class="est__fine">A typical scope for this kind of project — your actual scope is confirmed in my proposal.</p>
           </div>
         </aside>
       </div>
@@ -798,7 +798,7 @@ const steps = ['Building', 'Services', 'Size & structure', 'Site & timing', 'You
       const wrap = document.createElement('div');
       wrap.className = 'form-success';
       wrap.tabIndex = -1;
-      wrap.innerHTML = '<h3>Your scope is on its way</h3><p>Thanks — our engineering team will review your brief and come back to you with a proposal.</p>';
+      wrap.innerHTML = '<h3>Your scope is on its way</h3><p>Thanks — I’ll review your brief and come back to you with a proposal.</p>';
       form.replaceWith(wrap);
       wrap.focus();
     } catch {

@@ -1,0 +1,31 @@
+---
+// Personal wordmark: the name set in type, between the two accent bars.
+import { site } from '../data/site';
+---
+
+<span class="wordmark"><i></i>{site.name}<i></i></span>
+
+<style>
+  .wordmark {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #fff;
+    font-size: 1.6rem;
+    font-weight: 850;
+    font-stretch: 125%;
+    line-height: 1;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+  }
+
+  .wordmark i {
+    width: 14px;
+    height: 6px;
+    background: var(--blue-on-dark);
+  }
+
+  .wordmark i:last-child {
+    background: var(--red);
+  }
+</style>
